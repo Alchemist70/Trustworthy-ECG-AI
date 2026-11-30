@@ -1,0 +1,19 @@
+seed: 2026
+dataset:
+  root: data/raw/ptbxl
+  sampling_rate: 100
+  standardize: true
+model:
+  num_labels: 5
+  name: ecg_conv_baseline
+training:
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 0
+  cpu_threads: 2
+  cache_workers: 4
+  threshold: 0.5
+evaluation:
+  bootstrap_resamples: 2000
